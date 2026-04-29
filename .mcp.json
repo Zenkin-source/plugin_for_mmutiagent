@@ -1,0 +1,6 @@
+{
+  "code-workflow": {
+    "type": "builtin",
+    "description": "代码工作流插件内置工具"
+  }
+}

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+
+# Test artifacts
+**/test-project/
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Local Claude config
+.claude/
+
+# Project screenshots
+fa233b28-f638-4a10-b32c-aeea859a08bf.png
